@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Free calculators for loan EMI, goals, fixed deposits, retirement, inflation, credit card payoff and CIBIL score. Runs in your browser.">
+<title>MoneyCurve — Free Money Calculators</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap site-header-in">
+    <a class="brand" href="index.html"><svg viewBox="0 0 28 28" aria-hidden="true"><defs><linearGradient id="logo-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs><rect width="28" height="28" rx="7" fill="url(#logo-fill)"/><path d="M6 20c5 0 6-12 16-12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/><circle cx="22" cy="8" r="2" fill="#ffffff"/></svg>MoneyCurve</a>
+    <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="calculator.html">Calculators</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="home-hero">
+    <div>
+      <h1>Clear numbers for everyday <span>money decisions</span></h1>
+      <p class="lead">Seven free tools for loans, goals, deposits, retirement, inflation, card debt and credit score. Change any input and the answer updates instantly.</p>
+      <div class="hero-actions">
+        <a class="button" href="calculator.html">Open calculators</a>
+        <a class="button ghost" href="#how">How it works</a>
+      </div>
+      <ul class="hero-points">
+        <li>Free</li>
+        <li>No sign-up</li>
+        <li>Nothing leaves your browser</li>
+      </ul>
+    </div>
+    <div class="preview" aria-hidden="true">
+      <div class="k">Monthly EMI</div>
+      <div class="v">₹26,992</div>
+      <svg viewBox="0 0 320 120">
+        <defs><linearGradient id="preview-fill" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1d4ed8" stop-opacity="0.3"/><stop offset="1" stop-color="#1d4ed8" stop-opacity="0"/>
+        </linearGradient></defs>
+        <path d="M0 10C120 18 230 55 320 112V120H0Z" fill="url(#preview-fill)"/>
+        <path d="M0 10C120 18 230 55 320 112" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <div class="preview-row"><span>Loan ₹30,00,000</span><span>9% for 20 years</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="tools">
+    <h2 class="section-title">Seven tools, one place</h2>
+    <p class="section-lead">Each tool shows the answer, a chart, a plain-language insight, and the method behind the numbers.</p>
+    <div class="tool-grid" data-tool-grid></div>
+  </section>
+
+  <section class="section" id="how">
+    <h2 class="section-title">How it works</h2>
+    <p class="section-lead">No forms to submit and no waiting.</p>
+    <div class="steps">
+      <div><h3>Pick a tool</h3><p>Choose the calculator that matches your question.</p></div>
+      <div><h3>Move the sliders</h3><p>Set amounts, rates and years, or type exact values.</p></div>
+      <div><h3>Read the answer</h3><p>See the result, the chart, and what it means for you.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Why MoneyCurve</h2>
+    <p class="section-lead">Built to be simple, honest and private.</p>
+    <div class="trust">
+      <div><h3>Private by design</h3><p>Every calculation runs in your browser. Nothing you type is sent or stored anywhere.</p></div>
+      <div><h3>Transparent math</h3><p>Each calculator shows the method behind its numbers, so you can check the result yourself.</p></div>
+      <div><h3>Built for India</h3><p>Amounts in rupees with lakh and crore formatting, and quarterly compounding for deposits.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Common questions</h2>
+    <div class="faq">
+      <details><summary>Is MoneyCurve free?</summary><p>Yes. Every tool is free and needs no account.</p></details>
+      <details><summary>Is my data stored anywhere?</summary><p>No. All math runs inside your browser. The site has no server that receives your numbers.</p></details>
+      <details><summary>Is the CIBIL score real?</summary><p>No. It is an estimate from four habits. Your real score comes from your credit report at the official CIBIL website.</p></details>
+      <details><summary>How accurate are the results?</summary><p>The formulas are standard, but returns and inflation are your assumptions. Banks may also add fees and taxes that are not included.</p></details>
+      <details><summary>Does it work on a phone?</summary><p>Yes. The layout adapts to phone, tablet and desktop screens.</p></details>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta-band">
+      <h2>Ready to run your numbers?</h2>
+      <p>It takes less than a minute.</p>
+      <a class="button light" href="calculator.html">Open calculators</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><svg viewBox="0 0 28 28" aria-hidden="true"><defs><linearGradient id="logo-fill" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d4ed8"/><stop offset="1" stop-color="#0d9488"/></linearGradient></defs><rect width="28" height="28" rx="7" fill="url(#logo-fill)"/><path d="M6 20c5 0 6-12 16-12" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/><circle cx="22" cy="8" r="2" fill="#ffffff"/></svg>MoneyCurve</a>
+        <p>Free money calculators that run in your browser.</p>
+      </div>
+      <div>
+        <h4>Tools</h4>
+        <div class="foot-links" data-tool-links></div>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <div class="foot-links">
+          <a href="index.html">Home</a>
+          <a href="calculator.html">Calculators</a>
+          <a href="about.html">About</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span data-year></span> MoneyCurve</span>
+      <span>For education only. Returns and inflation are assumptions, not guarantees. Not financial advice.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
